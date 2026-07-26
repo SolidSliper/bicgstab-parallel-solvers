@@ -81,18 +81,11 @@ mpiexec -n 4 ./build/bicgstab_mpi
 
 Required: CMake 3.16+, a C++17 compiler with OpenMP, and an MPI implementation — MS-MPI on Windows, OpenMPI or MPICH elsewhere.
 
-## Roadmap
+## Implemented
 
 - [x] Serial BiCGSTAB with residual history and timing
 - [x] OpenMP assembly, matvec and reduction parallelization
 - [x] MPI row-block decomposition with collective matvec and dot products
-- [ ] **Strong and weak scaling study** — timings across 1…N ranks and threads, plotted, with the Amdahl ceiling marked
-- [ ] **Breakdown detection** — BiCGSTAB stalls when `rho` or `t.t` collapses; right now that returns silent garbage instead of an error
-- [ ] **Jacobi / ILU preconditioning** — cut the iteration count before optimizing per-iteration cost any further
-- [ ] **Matrix-free kernel evaluation** — the `N^2` dense storage is the real limit on grid refinement, not the solve time
-- [ ] **Hybrid MPI + OpenMP** build — one rank per socket, threads within
-- [ ] Non-blocking `Iallreduce` to overlap inner products with the next matvec
-- [ ] Unify the three variants behind one input parser instead of three compile-time `N` values
 
 ## Acknowledgments
 
