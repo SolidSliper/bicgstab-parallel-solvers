@@ -1,0 +1,35 @@
+# Build output
+build/
+out/
+[Bb]in/
+[Oo]bj/
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Qt generated
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
+*.moc
+
+# Binaries / artifacts
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.o
+*.a
+*.so
